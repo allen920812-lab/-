@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>今日挑戰投票</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+      background: #0f172a;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    button {
+      width: 200px;
+      padding: 15px;
+      margin: 10px;
+      border: none;
+      border-radius: 999px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      background: #1e293b;
+      color: white;
+    }
+
+    button:active {
+      background: #334155;
+    }
+
+    #msg {
+      margin-top: 20px;
+      font-size: 1.1rem;
+      color: #a5b4fc;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>今日挑戰投票</h1>
+
+  <button onclick="choose('A')">A</button>
+  <button onclick="choose('B')">B</button>
+  <button onclick="choose('C')">C</button>
+
+  <div id="msg">請選擇你的答案</div>
+
+  <script>
+    function choose(opt) {
+      document.getElementById('msg').innerText = `已選擇：${opt}！`;
+    }
+  </script>
+</body>
+</html>
